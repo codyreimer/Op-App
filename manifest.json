@@ -1,6 +1,6 @@
 {
- "name": "Oily App",
- "short_name": "Oily App",
+ "name": "Op App",
+ "short_name": "Op App",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -10,25 +10,25 @@
  "theme_color": "#11191d",
  "icons": [
   {
-   "src": "icon-oily2-192.png",
+   "src": "icon-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-oily2-192.png",
+   "src": "icon-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "maskable"
   },
   {
-   "src": "icon-oily2-512.png",
+   "src": "icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-oily2-512.png",
+   "src": "icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
