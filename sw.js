@@ -4,9 +4,9 @@ const M='opml1',ML=['ml/doccornernet_lean.bin','ml/scanic-mlDetector.js','ml/sca
 // the built-in PDF reader, kept the same way (rename the cache when these files change)
 const P='oppdf1',PDF=['pdf/fonts/FoxitDingbats.pfb','pdf/fonts/FoxitFixed.pfb','pdf/fonts/FoxitFixedBold.pfb','pdf/fonts/FoxitFixedBoldItalic.pfb','pdf/fonts/FoxitFixedItalic.pfb','pdf/fonts/FoxitSerif.pfb','pdf/fonts/FoxitSerifBold.pfb','pdf/fonts/FoxitSerifBoldItalic.pfb','pdf/fonts/FoxitSerifItalic.pfb','pdf/fonts/FoxitSymbol.pfb','pdf/fonts/LiberationSans-Bold.ttf','pdf/fonts/LiberationSans-BoldItalic.ttf','pdf/fonts/LiberationSans-Italic.ttf','pdf/fonts/LiberationSans-Regular.ttf','pdf/pdf.min.mjs','pdf/pdf.worker.min.mjs','pdf/wasm/jbig2.wasm','pdf/wasm/openjpeg.wasm','pdf/wasm/qcms_bg.wasm'];
 // the game's song, kept the same way so it plays with no signal
-const U='opmus2',MUS=['music/day1.mp3'];
+const U='opmus3',MUS=['music/battle.mp3'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(P).then(c=>c.addAll(PDF)).catch(()=>{}).then(()=>caches.open(M).then(c=>c.addAll(ML))).catch(()=>{}).then(()=>caches.open(C)).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>caches.open(U).then(c=>c.addAll(MUS)).catch(()=>{})).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.delete('opmus1').then(()=>clients.claim())));
+self.addEventListener('activate',e=>e.waitUntil(caches.delete('opmus1').then(()=>caches.delete('opmus2')).then(()=>clients.claim())));
 // newest version when there is signal, saved copy when there is not
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!='GET'||new URL(r.url).origin!=location.origin)return;
 const big=new URL(r.url).pathname.match(/\/(ml|pdf|music)\//);
