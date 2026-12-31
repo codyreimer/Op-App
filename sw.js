@@ -1,4 +1,4 @@
-const C='opapp',FILES=['./','index.html','manifest.json','icon-oily-192.png','icon-oily-512.png'];
+const C='opapp',FILES=['./','index.html','manifest.json','icon-oily2-192.png','icon-oily2-512.png'];
 // the page finder: large and never changes, so keep one saved copy (rename the cache if the files change)
 const M='opml1',ML=['ml/doccornernet_lean.bin','ml/scanic-mlDetector.js','ml/scanic-wasm_nn_mt_relaxed_base64.js','ml/scanic-wasm_nn_st_relaxed_base64.js','ml/scanic-wasm_nn_st_simd_base64.js'];
 // the built-in PDF reader, kept the same way (rename the cache when these files change)

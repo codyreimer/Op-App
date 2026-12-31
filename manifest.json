@@ -10,25 +10,25 @@
  "theme_color": "#11191d",
  "icons": [
   {
-   "src": "icon-oily-192.png",
+   "src": "icon-oily2-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-oily-192.png",
+   "src": "icon-oily2-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "maskable"
   },
   {
-   "src": "icon-oily-512.png",
+   "src": "icon-oily2-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-oily-512.png",
+   "src": "icon-oily2-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
