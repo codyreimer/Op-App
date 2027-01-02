@@ -9,6 +9,8 @@ self.addEventListener('install',e=>e.waitUntil(caches.open(P).then(c=>c.addAll(P
 self.addEventListener('activate',e=>e.waitUntil(caches.delete('opmus1').then(()=>caches.delete('opmus2')).then(()=>clients.claim())));
 // newest version when there is signal, saved copy when there is not
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!='GET'||new URL(r.url).origin!=location.origin)return;
+// the update check always goes to the network and is never saved
+if(new URL(r.url).pathname.endsWith('/version.txt'))return;
 const big=new URL(r.url).pathname.match(/\/(ml|pdf|music)\//);
 if(big)return e.respondWith(caches.open(big[1]=='ml'?M:big[1]=='pdf'?P:U).then(c=>c.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok)c.put(r,res.clone());return res}))));
 const net=fetch(r,{cache:'no-cache'}).then(async res=>{if(res.ok){const c=await caches.open(C);await c.put(r,res.clone())}return res});
