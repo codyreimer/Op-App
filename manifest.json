@@ -1,7 +1,7 @@
 {
- "name": "Op App",
- "short_name": "Op App",
- "description": "Field tools, a document scanner, a calendar notepad and the Oily idle adventure, all in one app.",
+ "name": "Oily App",
+ "short_name": "Oily App",
+ "description": "Oily, a little oil drop on an idle adventure through 17 places, with a document scanner, calendar notepad and field tools built in.",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -11,25 +11,25 @@
  "theme_color": "#11191d",
  "icons": [
   {
-   "src": "icon-192.png",
+   "src": "icon-sun-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-192.png",
+   "src": "icon-sun-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "maskable"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-sun-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-sun-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
