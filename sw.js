@@ -1,6 +1,6 @@
 const C='opapp',FILES=['./','index.html','manifest.json','icon-sun-192.png','icon-sun-512.png'];
 // the page finder: large and never changes, so keep one saved copy (rename the cache if the files change)
-const M='opml1',ML=['ml/doccornernet_lean.bin','ml/scanic-mlDetector.js','ml/scanic-wasm_nn_mt_relaxed_base64.js','ml/scanic-wasm_nn_st_relaxed_base64.js','ml/scanic-wasm_nn_st_simd_base64.js'];
+const M='opml1',ML=['ml/doccornernet_lean.bin','ml/scanic-mlDetector.js','ml/scanic-wasm_nn_st_relaxed_base64.js','ml/scanic-wasm_nn_st_simd_base64.js'];
 // the built-in PDF reader, kept the same way (rename the cache when these files change)
 const P='oppdf1',PDF=['pdf/fonts/FoxitDingbats.pfb','pdf/fonts/FoxitFixed.pfb','pdf/fonts/FoxitFixedBold.pfb','pdf/fonts/FoxitFixedBoldItalic.pfb','pdf/fonts/FoxitFixedItalic.pfb','pdf/fonts/FoxitSerif.pfb','pdf/fonts/FoxitSerifBold.pfb','pdf/fonts/FoxitSerifBoldItalic.pfb','pdf/fonts/FoxitSerifItalic.pfb','pdf/fonts/FoxitSymbol.pfb','pdf/fonts/LiberationSans-Bold.ttf','pdf/fonts/LiberationSans-BoldItalic.ttf','pdf/fonts/LiberationSans-Italic.ttf','pdf/fonts/LiberationSans-Regular.ttf','pdf/pdf.min.mjs','pdf/pdf.worker.min.mjs','pdf/wasm/jbig2.wasm','pdf/wasm/openjpeg.wasm','pdf/wasm/qcms_bg.wasm'];
 // the game's song, kept the same way so it plays with no signal
